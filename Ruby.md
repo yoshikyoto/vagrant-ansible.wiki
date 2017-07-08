@@ -13,4 +13,5 @@ eval "$(rbenv init -)"
 
 ```
 gem install rails
+gem install bundler
 ```
