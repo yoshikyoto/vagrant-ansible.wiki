@@ -15,3 +15,9 @@ eval "$(rbenv init -)"
 gem install rails
 gem install bundler
 ```
+
+なんかbuldle installのsqliteで止まってしまうのでsqliteをインストール
+
+```
+yum install sqlite
+```
